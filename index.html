@@ -1,237 +1,367 @@
-<p><span style="background-color:#ffffff;"><span style="color:#000099;"></span></span></p>
+<!DOCTYPE html>
 
-<p><span style="font-size:1.125em;">當實踐圖書館沒有您需要的圖書時，您可以查詢其他圖書館，並且前往借書，這就是「跨校借書服務」。</span></p>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>跨校借書服務（免費）｜實踐大學圖書館</title>
+<!-- 官網嵌入說明：本檔為可獨立開啟的完整 HTML。若貼入官網內容編輯器，
+     請依後台支援方式 將下方 style、main 內的內容及末尾 script 分別保留。
+     若 CMS 已顯示頁面 H1，請移除本檔 H1，並將外層 main 改為 div（保留 class）。
+     CSS 只作用於 .usc-ill 內容及本檔預覽用 body。JS 被移除時仍顯示完整資料表。
+     資料依原始 HTML，不代表已重新核實各館即時規定或連結。 -->
+<style>
+/* 獨立預覽的背景；官網嵌入時無須設定全站 body。 */
+body.usc-ill-preview { margin:0; background:#F5F2EC; }
+.usc-ill {
+  --ill-primary:#36584A;
+  --ill-warning:#855426;
+  --ill-text:#272B29;
+  --ill-bg:#F5F2EC;
+  --ill-white:#FFFFFF;
+  --ill-note:#F4E5D2;
+  color:var(--ill-text);
+  font-family:inherit;
+  font-size:1rem;
+  line-height:1.75;
+  overflow-wrap:anywhere;
+  text-align:start;
+}
+.usc-ill-preview .usc-ill {
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  max-width:1120px;
+  margin-inline:auto;
+  padding:2rem clamp(1rem,3vw,2.75rem) 3rem;
+}
+.usc-ill, .usc-ill * { box-sizing:border-box; }
+.usc-ill [hidden] { display:none !important; }
+.usc-ill .ill-sr-only {
+  position:absolute; width:1px; height:1px; padding:0;
+  margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0;
+}
+.usc-ill h1, .usc-ill h2, .usc-ill h3 { color:var(--ill-primary); font-weight:700; line-height:1.35; margin:0; }
+.usc-ill h1 { font-size:clamp(1.75rem,3.3vw,2.5rem); letter-spacing:.015em; color:var(--ill-text); }
+.usc-ill h2 { font-size:1.5rem; margin-block-end:1.1rem; }
+.usc-ill h3 { font-size:1.2rem; margin-block-end:.65rem; }
+.usc-ill p { margin:.5rem 0 1rem; }
+.usc-ill p:last-child { margin-block-end:0; }
+.usc-ill a {
+  color:var(--ill-primary); font-weight:600; text-decoration:underline;
+  text-underline-offset:.18em; text-decoration-thickness:.09em;
+}
+.usc-ill a:visited { color:var(--ill-primary); }
+.usc-ill a:hover { text-decoration-thickness:.15em; }
+.usc-ill :focus-visible {
+  outline:3px solid var(--ill-warning); outline-offset:3px;
+  box-shadow:0 0 0 2px var(--ill-white);
+}
+.usc-ill .ill-skip {
+  position:absolute; top:.5rem; left:.5rem; padding:.6rem 1rem;
+  z-index:10; background:var(--ill-white); transform:translateY(-180%);
+}
+.usc-ill .ill-skip:focus { transform:none; }
+.usc-ill .ill-hero {
+  background:var(--ill-white); padding:clamp(1.25rem,3vw,2.5rem);
+  border-top:5px solid var(--ill-primary);
+  border-radius:.25rem;
+}
+.usc-ill .ill-site-link {
+  margin:0 0 .65rem; font-size:.95rem;
+}
+.usc-ill .ill-site-link a {
+  text-decoration-thickness:.075em; display:inline-block; min-height:24px;
+}
+.usc-ill .ill-intro { font-size:1.075rem; margin:1rem 0 0; max-width:72ch; }
+.usc-ill .ill-nav {
+  margin:1.15rem 0 0; border-bottom:2px solid var(--ill-primary);
+  display:flex; flex-wrap:wrap; gap:.4rem .75rem; align-items:center;
+  padding:0 0 .75rem;
+}
+.usc-ill .ill-nav a {
+  background:var(--ill-white); border:1px solid var(--ill-primary);
+  border-radius:.25rem; padding:.5rem .85rem; min-height:44px;
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.usc-ill .ill-nav a:hover { background:var(--ill-primary); color:var(--ill-white); }
+.usc-ill .ill-nav a:focus-visible { outline-offset:4px; }
+.usc-ill .ill-panel {
+  margin-top:1.5rem; padding:clamp(1.25rem,3vw,2rem); background:var(--ill-white);
+  border-radius:.25rem; min-width:0;
+}
+.usc-ill section[id] { scroll-margin-block-start:1.25rem; }
+.usc-ill .ill-facts {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  margin:0; gap:1px; border:1px solid var(--ill-bg); background:var(--ill-bg);
+}
+.usc-ill .ill-facts > div { background:var(--ill-white); padding:1rem; min-width:0; }
+.usc-ill .ill-facts dt { font-weight:700; color:var(--ill-primary); font-size:.95rem; }
+.usc-ill .ill-facts dd { margin:.25rem 0 0; font-size:1.05rem; }
+.usc-ill .ill-facts strong { font-size:1.3rem; color:var(--ill-text); }
+.usc-ill .ill-note {
+  border-inline-start:4px solid var(--ill-warning);
+  background:var(--ill-note); padding:1rem 1.15rem; margin:1.1rem 0 0;
+}
+.usc-ill .ill-note strong { color:var(--ill-warning); }
+.usc-ill .ill-steps {
+  list-style:decimal; margin:0; padding:0 0 0 2.3rem;
+}
+.usc-ill .ill-steps > li { padding:0 0 1.15rem .45rem; margin:0 0 1.1rem; border-bottom:1px solid var(--ill-bg); }
+.usc-ill .ill-steps > li:last-child { border-bottom:0; padding-bottom:0; margin-bottom:0; }
+.usc-ill .ill-steps > li::marker { color:var(--ill-primary); font-weight:700; font-size:1.35em; }
+.usc-ill .ill-steps h3 { margin-bottom:.25rem; }
+.usc-ill .ill-steps p { margin:.2rem 0 .6rem; }
+.usc-ill .ill-list { margin:.4rem 0 0; padding-inline-start:1.5rem; }
+.usc-ill .ill-list li { margin-bottom:.35rem; }
+.usc-ill .ill-tools {
+  background:var(--ill-bg); margin:1.2rem 0 1.5rem; padding:1.1rem;
+  border-radius:.25rem;
+}
+.usc-ill .ill-control-row {
+  display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) auto;
+  gap:1rem; align-items:end;
+}
+.usc-ill .ill-control { min-width:0; }
+.usc-ill label { display:block; font-weight:700; margin-bottom:.25rem; }
+.usc-ill input, .usc-ill select, .usc-ill button {
+  font:inherit; color:var(--ill-text); line-height:1.4;
+  border:1px solid var(--ill-primary); border-radius:.25rem; background:var(--ill-white);
+  min-height:44px; padding:.65rem .75rem; max-width:100%; min-width:0;
+}
+.usc-ill input, .usc-ill select { width:100%; }
+.usc-ill input::placeholder { color:var(--ill-text); opacity:1; }
+.usc-ill button {
+  cursor:pointer; color:var(--ill-white); background:var(--ill-primary);
+  font-weight:700; min-width:6rem;
+}
+.usc-ill button:hover { color:var(--ill-primary); background:var(--ill-white); }
+.usc-ill .ill-search-help { margin:.6rem 0 .35rem; font-size:.95rem; }
+.usc-ill .ill-status { margin:0; font-weight:700; color:var(--ill-primary); }
+.usc-ill .ill-table-hint { font-size:.95rem; margin:1rem 0; }
+.usc-ill .ill-region { padding-top:.5rem; }
+.usc-ill .ill-region + .ill-region { margin-top:2rem; }
+.usc-ill .ill-region h3 { padding-inline-start:.65rem; border-inline-start:4px solid var(--ill-primary); }
+.usc-ill .ill-org-links { font-size:.95rem; margin-bottom:.75rem; }
+.usc-ill .ill-table-scroll { overflow-x:auto; max-width:100%; border:1px solid var(--ill-primary); }
+.usc-ill table {
+  border-collapse:collapse; width:100%; min-width:650px; table-layout:auto;
+  color:var(--ill-text); background:var(--ill-white); margin:0; font-size:1rem;
+}
+.usc-ill thead th { background:var(--ill-primary); color:var(--ill-white); font-weight:700; text-align:start; }
+.usc-ill th, .usc-ill td {
+  padding:.65rem .75rem; vertical-align:middle; text-align:start; border:0;
+  border-bottom:1px solid var(--ill-bg); line-height:1.55;
+}
+.usc-ill thead th { border-bottom:0; }
+.usc-ill tbody th { font-weight:600; }
+.usc-ill tbody tr:nth-child(even) { background:var(--ill-bg); }
+.usc-ill tbody tr:hover, .usc-ill tbody tr:focus-within { background:var(--ill-note); }
+.usc-ill tbody tr:last-child > * { border-bottom:0; }
+.usc-ill tbody th a { display:inline-block; min-height:24px; }
+.usc-ill th:nth-child(1), .usc-ill td:nth-child(1) { width:25%; }
+.usc-ill th:nth-child(2) { width:30%; }
+.usc-ill th:nth-child(n+3), .usc-ill td:nth-child(n+3) { text-align:center; }
+.usc-ill .ill-links { padding-inline-start:1.5rem; margin:.5rem 0 0; }
+.usc-ill .ill-links a { display:inline-block; min-height:24px; }
+.usc-ill .ill-bottom { margin-top:1.5rem; text-align:end; }
+.usc-ill .ill-bottom a { display:inline-flex; align-items:center; min-height:44px; padding:.4rem .5rem; }
+@media (max-width:680px) {
+  .usc-ill-preview .usc-ill { padding:1rem .75rem 2rem; }
+  .usc-ill .ill-panel { padding:1.15rem; }
+  .usc-ill .ill-control-row { grid-template-columns:minmax(0,1fr); gap:.75rem; }
+  .usc-ill button { width:100%; }
+}
+@media (max-width:440px) {
+  .usc-ill .ill-hero, .usc-ill .ill-panel { padding:1rem; }
+  .usc-ill .ill-facts { grid-template-columns:minmax(0,1fr); }
+  .usc-ill .ill-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem; }
+  .usc-ill .ill-nav a { padding:.45rem .3rem; }
+  .usc-ill .ill-tools { padding:.8rem; }
+}
+@media print {
+  body.usc-ill-preview { background:white; }
+  .usc-ill-preview .usc-ill { max-width:none; padding:0; }
+  .usc-ill .ill-nav, .usc-ill .ill-tools, .usc-ill .ill-bottom, .usc-ill .ill-table-hint, .usc-ill .ill-skip { display:none; }
+  .usc-ill .ill-table-scroll { overflow:visible; }
+  .usc-ill table { min-width:0; }
+  .usc-ill tr { break-inside:avoid; }
+  .usc-ill .ill-panel { padding:.5rem 0; }
+}
 
-<p><span style="font-size:1.125em;">通常，其他學校圖書館的書，不開放外校人士借閱。除非，有簽訂館際互借約定的學校。</span><span style="font-size:1.125em;">以下的合作學校，都是本校的館際互惠學校，實踐師生可以先到圖書館，借出某校的借書證，再持證親自至該校借書與還書。</span>&nbsp; &nbsp;</p>
-
-<blockquote>
-<p>借證之前，您需要先查詢這本書在哪間圖書館。查詢方式有二種。</p>
-
-<p><strong>方式一</strong>：一一進入各校的圖書館網站，利用「館藏目錄查詢系統」查詢。</p>
-
-<p><strong>方式二：</strong>利用圖書館聯合目錄（<a href="https://metacat.ntu.edu.tw/" title="metacat"><span style="color:#0000cc;"><u>MetaCat+</u></span></a>），的「單位機構篩選」將想要查詢的圖書館勾選後，一次查詢。&nbsp; &nbsp; &nbsp;&nbsp;</p>
-</blockquote>
-
-<ul style="margin-left: 40px;">
-	<li><span style="font-size:1em;">服務對象：本校專任教職員工及在籍學生</span></li>
-	<li><span style="font-size:1em;">服務方式：教職員工憑服務證，學生憑學生證，借出「XX館借閱證」，再前往該圖書館。</span></li>
-	<li><span style="font-size:1em;">借證地點：圖書館B1借還書服務台</span></li>
-	<li><span style="font-size:1em;">證件借用：<span style="color:#c0392b;"><strong>30天（還證之前，請確認<span style="background-color:#ffff00;">他校的圖書已全部歸還&amp;逾期罰款已全數繳清</span>）</strong></span></span></li>
-	<li><span style="font-size:1em;">使用方式：持【館際借書證】<span style="color:#c0392b;"><strong>親自</strong></span>至各合作館，辦理借書、還書。</span></li>
-	<li><span style="font-size:1em;">詳細辦法：<a href="/var/file/75/1075/img/391/788308959.pdf" title="實踐大學圖書館館際合作規則 第四條 館際借書證服務辦法"><span style="color:#0000ff;"><u>實踐大學圖書館館際合作規則 第四條 館際借書證服務辦法</u></span></a></span></li>
+/* 分組試作版型：保留共同規則及多欄學校清單。 */
+.usc-ill .ill-group { background:var(--ill-white); border:1px solid var(--ill-primary); border-radius:8px; padding:clamp(14px,3vw,24px); margin:16px 0; min-width:0; }
+.usc-ill .ill-group h4 { color:var(--ill-primary); font-size:1.2rem; line-height:1.5; margin:0 0 12px; }
+.usc-ill .ill-group h5 { color:var(--ill-primary); font-size:1rem; line-height:1.5; margin:16px 0 4px; }
+.usc-ill .ill-group-rules { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); gap:12px; background:var(--ill-bg); padding:12px 16px; margin:0; }
+.usc-ill .ill-group-rules dt { font-size:.95rem; }
+.usc-ill .ill-group-rules dd { margin:0; font-weight:700; color:var(--ill-primary); font-size:1.15rem; }
+.usc-ill .ill-school-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px 24px; padding-inline-start:24px; margin:8px 0; list-style:disc; }
+.usc-ill .ill-school-list a { display:inline-block; min-height:24px; }
+.usc-ill .ill-group .ill-table-scroll { border:0; }
+.usc-ill .ill-compare { min-width:480px; }
+.usc-ill .ill-compare caption { text-align:start; font-weight:600; padding-bottom:8px; }
+.usc-ill .ill-compare th, .usc-ill .ill-compare td { width:auto; text-align:start; padding:10px; border-bottom:1px solid var(--ill-primary); }
+.usc-ill .ill-compare tbody th { font-weight:normal; }
+@media(max-width:720px){ .usc-ill .ill-school-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:480px){ .usc-ill .ill-school-list { grid-template-columns:minmax(0,1fr); } }
+@media print { .usc-ill .ill-compare { min-width:0; } }
+</style>
+</head>
+<body class="usc-ill-preview">
+<main aria-labelledby="usc-ill-title" class="usc-ill" id="usc-ill-top">
+<a class="ill-skip" href="#usc-ill-partners">跳至合作圖書館查詢</a>
+<header class="ill-hero">
+<p class="ill-site-link"><a href="https://lib.usc.edu.tw/?Lang=zh-tw">實踐大學圖書館</a> ／ 館際合作</p>
+<h1 id="usc-ill-title">跨校借書服務（免費）</h1>
+<p class="ill-intro">當本館沒有您需要的圖書時，可先查詢合作圖書館館藏，向本館借用館際借書證，再親自前往合作館借書及還書。</p>
+</header>
+<nav aria-label="本頁快速導覽" class="ill-nav">
+<a href="#usc-ill-service">服務說明</a>
+<a href="#usc-ill-process">借閱流程</a>
+<a href="#usc-ill-partners">合作圖書館</a>
+<a href="#usc-ill-notice">注意事項</a>
+</nav>
+<section aria-labelledby="usc-ill-service-title" class="ill-panel" id="usc-ill-service">
+<h2 id="usc-ill-service-title">服務說明</h2>
+<dl class="ill-facts">
+<div><dt>服務對象</dt><dd>本校專任教職員工及在籍學生</dd></div>
+<div><dt>借證地點</dt><dd>圖書館 B1 借還書服務台</dd></div>
+<div><dt>攜帶證件</dt><dd>教職員工：服務證<br/>學生：學生證</dd></div>
+<div><dt>館際借書證借用期限</dt><dd><strong>30 天</strong></dd></div>
+</dl>
+<div class="ill-note"><strong>請注意兩種期限：</strong>館際借書證借用期限為 30 天；實際圖書借閱冊數、期限及預約續借規定，請參照下方各合作關係資料。</div>
+</section>
+<section aria-labelledby="usc-ill-process-title" class="ill-panel" id="usc-ill-process">
+<h2 id="usc-ill-process-title">借閱流程</h2>
+<ol class="ill-steps">
+<li>
+<h3>查詢合作圖書館館藏</h3>
+<p>請先確認需要的圖書由哪一間圖書館典藏：</p>
+<ul class="ill-list">
+<li>方式一：至各合作館網站，使用館藏目錄查詢系統查詢。</li>
+<li>方式二：使用<a href="https://metacat.ntu.edu.tw/">圖書館聯合目錄 MetaCat+</a>，於「單位機構篩選」勾選欲查詢的圖書館後一次查詢。</li>
 </ul>
+</li>
+<li>
+<h3>確認合作館及借閱權限</h3>
+<p>參照下方 <a href="#usc-ill-partners">合作圖書館與借閱權限</a>，確認適用的合作關係、借閱冊數及期限。</p>
+</li>
+<li>
+<h3>向本館借用館際借書證</h3>
+<p>攜帶服務證或學生證，至圖書館 B1 借還書服務台借用欲前往館別的館際借書證。</p>
+</li>
+<li>
+<h3>親自至合作館借書及還書</h3>
+<p>持館際借書證親自至該館辦理圖書借閱及歸還，並依合作館規定辦理。</p>
+</li>
+<li>
+<h3>歸還館際借書證</h3>
+<p>確認他館圖書全部歸還、逾期罰款全數繳清後，再於借證期限內將館際借書證歸還本館。</p>
+</li>
+</ol>
+</section>
+<section aria-labelledby="usc-ill-partners-title" class="ill-panel" id="usc-ill-partners">
+<h2 id="usc-ill-partners-title">合作圖書館與借閱權限</h2>
+<p>同一圖書館可能同時隸屬不同合作組織，其借閱權限可能不同；請依實際借用的館際借書證確認適用規定。</p>
+<div class="ill-tools" hidden="" id="usc-ill-tools">
+<div class="ill-control-row">
+<div class="ill-control">
+<label for="usc-ill-search">學校／圖書館名稱</label>
+<input aria-describedby="usc-ill-search-help" autocomplete="off" id="usc-ill-search" placeholder="例如：東吳大學" type="search"/>
+</div>
+<div class="ill-control">
+<label for="usc-ill-region-filter">地區</label>
+<select id="usc-ill-region-filter">
+<option value="all">全部地區</option>
+<option value="usc-ill-north">北部／中部／東部地區</option>
+<option value="usc-ill-south">南部地區</option>
+</select>
+</div>
+<button id="usc-ill-clear" type="button">清除篩選</button>
+</div>
+<p class="ill-search-help" id="usc-ill-search-help">輸入校名或館名的部分文字即可搜尋；也可搭配地區篩選。</p>
+<p aria-atomic="true" aria-live="polite" class="ill-status" id="usc-ill-status" role="status"></p>
+</div>
+<p class="ill-table-hint">點選學校或圖書館名稱可進入原連結。相同合作組織及借閱規則集中呈現；個別合作館比較表較寬時，可左右捲動查看。</p>
+<div>
+<section aria-labelledby="usc-ill-north-title" class="ill-region" data-region="" id="usc-ill-north">
+<h3 id="usc-ill-north-title">北部／中部／東部地區</h3>
+<p class="ill-org-links">合作組織連結：<a href="https://www2.takming.edu.tw/lib/htm/pattsiran/">八芝連 圖書互借辦法</a>、<a href="http://u9.tku.edu.tw/index.cshtml">優久大學聯盟</a></p>
 
-<p><span style="background-color:#ffff00;">【北部/中部/東部地區】</span></p>
+<section aria-labelledby="usc-ill-north-group-1" class="ill-group" data-group=""><h4 id="usc-ill-north-group-1">八芝連</h4><dl class="ill-group-rules"><div><dt>借閱冊數</dt><dd>5 冊</dd></div><div><dt>借閱期限</dt><dd>21 天</dd></div><div><dt>預約／續借</dt><dd>不提供</dd></div></dl><h5>合作圖書館</h5><ul class="ill-school-list"><li data-record=""><a data-school="" href="https://sirsi.ttu.edu.tw/uhtbin/cgisirsi/?ps=i2w6RVGiw8/x/X/60/1182/X">大同大學</a></li><li data-record=""><a data-school="" href="http://webpac.pccu.edu.tw/search~S1*cht">中國文化大學</a></li><li data-record=""><a data-school="" href="https://uco-scu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_SCU:886SCU_INST">東吳大學</a></li><li data-record=""><a data-school="" href="https://idm.nycu.ust.edu.tw/sso/886UST_NYCU/saml2/login/?next=/saml2/idp/login/process/">陽明交通大學</a></li><li data-record=""><a data-school="" href="https://webpac.utaipei.edu.tw/index?domain=3">臺北市立大學(天母校區)</a></li><li data-record=""><a data-school="" href="https://lib.tumt.edu.tw/p/412-1033-4110.php?Lang=zh-tw">臺北海洋科技大學</a></li><li data-record=""><a data-school="" href="https://tghtpe.ent.sirsidynix.net/client/zh_TW/vgh">臺北榮民總醫院圖書館</a></li><li data-record=""><a data-school="" href="https://tnua.on.worldcat.org/discovery">臺北藝術大學</a></li><li data-record=""><a data-school="" href="https://library.ntunhs.edu.tw/">臺北護理健康大學</a></li><li data-record=""><a data-school="" href="https://uco-mcu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_MCU:886MCU_INST&amp;lang=zh-tw">銘傳大學</a></li><li data-record=""><a data-school="" href="http://140.131.140.11/webpac/search.cfm">德明財經科技大學</a></li><li data-record=""><a data-school="" href="https://webpac.mmu.edu.tw/">馬偕醫學大學</a></li></ul></section><section aria-labelledby="usc-ill-north-group-2" class="ill-group" data-group=""><h4 id="usc-ill-north-group-2">優久大學聯盟</h4><dl class="ill-group-rules"><div><dt>借閱冊數</dt><dd>10 冊</dd></div><div><dt>借閱期限</dt><dd>21 天</dd></div><div><dt>預約／續借</dt><dd>不提供</dd></div></dl><h5>合作圖書館</h5><ul class="ill-school-list"><li data-record=""><a data-school="" href="https://sirsi.ttu.edu.tw/uhtbin/cgisirsi/?ps=i2w6RVGiw8/x/X/60/1182/X">大同大學</a></li><li data-record=""><a data-school="" href="https://lib.cycu.edu.tw/">中原大學</a></li><li data-record=""><a data-school="" href="http://webpac.pccu.edu.tw/search~S1*cht">中國文化大學</a></li><li data-record=""><a data-school="" href="https://lib.shu.edu.tw/">世新大學</a></li><li data-record=""><a data-school="" href="https://uco-scu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_SCU:886SCU_INST">東吳大學</a></li><li data-record=""><a data-school="" href="https://webpac.lib.thu.edu.tw/">東海大學</a></li><li data-record=""><a data-school="" href="https://www.lib.tku.edu.tw/">淡江大學</a></li><li data-record=""><a data-school="" href="http://web.lib.fcu.edu.tw/library/">逢甲大學</a></li><li data-record=""><a data-school="" href="https://libelis.tmu.edu.tw/webpacIndex.jsp">臺北醫學大學</a></li><li data-record=""><a data-school="" href="https://library.lib.fju.edu.tw:444/patroninfo*cht~S0">輔仁大學</a></li><li data-record=""><a data-school="" href="https://uco-mcu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_MCU:886MCU_INST&amp;lang=zh-tw">銘傳大學</a></li><li data-record=""><a data-school="" href="http://webpac.lib.pu.edu.tw/webpac/webpacIndex.jsp">靜宜大學</a></li></ul></section><section aria-labelledby="usc-ill-north-group-3" class="ill-group" data-group=""><h4 id="usc-ill-north-group-3">個別合作</h4><dl class="ill-group-rules"><div><dt>借閱冊數</dt><dd>5 冊</dd></div><div><dt>借閱期限</dt><dd>21 天</dd></div><div><dt>預約／續借</dt><dd>不提供</dd></div></dl><h5>合作圖書館</h5><ul class="ill-school-list"><li data-record=""><a data-school="" href="https://webpac.cute.edu.tw/webpacIndex.jsp">中國科技大學</a></li><li data-record=""><a data-school="" href="http://134.208.29.176:8080/toread/opac">東華大學</a></li><li data-record=""><a data-school="" href="https://lib.ctcn.edu.tw/">耕莘健康管理專科學校</a></li><li data-record=""><a data-school="" href="http://webopac.hfu.edu.tw/webopac/">華梵大學</a></li><li data-record=""><a data-school="" href="https://holding.lib.ntut.edu.tw/">臺北科技大學</a></li><li data-record=""><a data-school="" href="http://www.lib.ntu.edu.tw/">臺灣大學</a></li><li data-record=""><a data-school="" href="http://libsearch.tcpa.edu.tw/webpacIndex.jsp">臺灣戲曲學院</a></li><li data-record=""><a data-school="" href="https://lib.ntua.edu.tw/wSite/mp">臺灣藝術大學</a></li><li data-record=""><a data-school="" href="https://lib.tfai.org.tw/">國家電影及視聽文化中心</a></li></ul></section></section>
+<section aria-labelledby="usc-ill-south-title" class="ill-region" data-region="" id="usc-ill-south">
+<h3 id="usc-ill-south-title">南部地區</h3>
+<p class="ill-org-links">合作組織連結：<a href="http://kaul.lib.stu.edu.tw/">高雄地區大學圖書館聯盟</a></p>
 
-<table style="border-collapse:collapse; width:600px" width="601">
-	<colgroup>
-		<col style="width:95pt" width="126" />
-		<col style="width:160pt" width="214" />
-		<col span="3" style="width:65pt" width="87" />
-	</colgroup>
-	<tbody>
-		<tr>
-			<td class="xl66" style="border-width: 1px; border-style: solid; border-color: black gray gray black; height: 49px; width: 126px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153);"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none">組織名稱</span></span></span></span></span></span></td>
-			<td class="xl67" style="border-bottom: 1px solid gray; width: 214px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid gray; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none">合作學校</span></span></span></span></span></span></td>
-			<td class="xl67" style="border-bottom: 1px solid gray; width: 87px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid gray; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none">借書冊數</span></span></span></span></span></span></td>
-			<td class="xl67" style="border-bottom: 1px solid gray; width: 87px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid gray; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none">借書期限</span></span></span></span></span></span></td>
-			<td class="xl68" style="border-bottom: 1px solid gray; width: 87px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none">預約續借</span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl69" rowspan="12" style="border-bottom:1px solid gray; height:324px; width:126px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid black">
-			<p><a href="https://www2.takming.edu.tw/lib/htm/pattsiran/" title="八芝連圖書互借辦法"><span style="color:#0000ff;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">八芝連</span></span></span></span></span></span></span></a></p>
-
-			<p><a href="https://www2.takming.edu.tw/lib/htm/pattsiran/" title="八芝連圖書互借辦法"><span style="color:#0000ff;"><u><span style="background-color:#ffffff;">圖書互借辦法</span></u></span></a></p>
-			</td>
-			<td class="xl70" style="border-bottom:1px solid gray; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://sirsi.ttu.edu.tw/uhtbin/cgisirsi/?ps=i2w6RVGiw8/x/X/60/1182/X" title="大同大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">大同大學</span></span></span></span></span></span></span></a></td>
-			<td class="xl71" rowspan="12" style="border-bottom:1px solid gray; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">5冊</span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="12" style="border-bottom:1px solid gray; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">21天</span></span></span></span></span></span></td>
-			<td class="xl72" rowspan="12" style="border-bottom:1px solid gray; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid black; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">不提供</span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://webpac.pccu.edu.tw/search~S1*cht"><span style="color:#000000;"><span style="font-size:14.0pt">中國文化大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://uco-scu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_SCU:886SCU_INST" title="東吳大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">東吳大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://idm.nycu.ust.edu.tw/sso/886UST_NYCU/saml2/login/?next=/saml2/idp/login/process/" title="陽明交通大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">陽明交通大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><u><a href="https://webpac.utaipei.edu.tw/index?domain=3" title="臺北市立大學(天母校區)"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">臺北市立大學(天母校區)</span></span></span></span></span></span></span></a></u></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://lib.tumt.edu.tw/p/412-1033-4110.php?Lang=zh-tw" title="臺北海洋科技大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">臺北海洋科技大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://tghtpe.ent.sirsidynix.net/client/zh_TW/vgh" title="臺北榮民總醫院圖書館"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">臺北榮民總醫院圖書館</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><u><a href="https://tnua.on.worldcat.org/discovery" title="臺北藝術大學"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="color:#000000;"><span style="font-size:14.0pt">臺北藝術大學</span></span></span></span></span></span></span></a></u></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://library.ntunhs.edu.tw/" title="臺北護理健康大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">臺北護理健康大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://uco-mcu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_MCU:886MCU_INST&amp;lang=zh-tw" title="銘傳大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">銘傳大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://140.131.140.11/webpac/search.cfm"><span style="color:#000000;"><span style="font-size:14.0pt">德明財經科技大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://webpac.mmu.edu.tw/" title="馬偕醫學大學">馬偕醫學大學</a></td>
-		</tr>
-		<tr>
-			<td class="xl69" rowspan="12" style="border-bottom:1px solid gray; height:324px; width:126px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid black"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://u9.tku.edu.tw/index.cshtml"><span style="color:#0000ff;"><span style="font-size:14.0pt">優久大學聯盟</span></span></a></span></span></span></span></span></td>
-			<td class="xl70" style="border-bottom:1px solid gray; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://sirsi.ttu.edu.tw/uhtbin/cgisirsi/?ps=i2w6RVGiw8/x/X/60/1182/X" title="大同大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">大同大學</span></span></span></span></span></span></span></a></td>
-			<td class="xl71" rowspan="12" style="border-bottom:1px solid gray; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">10冊</span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="12" style="border-bottom:1px solid gray; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">21天</span></span></span></span></span></span></td>
-			<td class="xl72" rowspan="12" style="border-bottom:1px solid gray; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid black; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">不提供</span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="https://lib.cycu.edu.tw/" title="前往中原大學圖書館館藏查詢系統"><span style="color:#000000;"><span style="font-size:14.0pt">中原大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://webpac.pccu.edu.tw/search~S1*cht"><span style="color:#000000;"><span style="font-size:14.0pt">中國文化大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://lib.shu.edu.tw/" title="世新大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">世新大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://uco-scu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_SCU:886SCU_INST" title="東吳大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">東吳大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="https://webpac.lib.thu.edu.tw/"><span style="color:#000000;"><span style="font-size:14.0pt">東海大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://www.lib.tku.edu.tw/" title="淡江大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">淡江大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://web.lib.fcu.edu.tw/library/"><span style="color:#000000;"><span style="font-size:14.0pt">逢甲大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="https://libelis.tmu.edu.tw/webpacIndex.jsp"><span style="color:#000000;"><span style="font-size:14.0pt">臺北醫學大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="https://library.lib.fju.edu.tw:444/patroninfo*cht~S0"><span style="color:#000000;"><span style="font-size:14.0pt">輔仁大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://uco-mcu.primo.exlibrisgroup.com/discovery/search?vid=886UCO_MCU:886MCU_INST&amp;lang=zh-tw" title="銘傳大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">銘傳大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://webpac.lib.pu.edu.tw/webpac/webpacIndex.jsp"><span style="color:#000000;"><span style="font-size:14.0pt">靜宜大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl81" colspan="1" rowspan="9" style="border-bottom:1px solid black; height:216px; width:126px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid black"><span style="font-size:19px"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">個別合作</span></span></span></span></span></td>
-			<td class="xl70" style="border-bottom:1px solid gray; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="https://webpac.cute.edu.tw/webpacIndex.jsp"><span style="color:#000000;"><span style="font-size:14.0pt">中國科技大學</span></span></a></span></span></span></span></span></td>
-			<td class="xl71" colspan="1" rowspan="9" style="border-bottom:1px solid black; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">5冊</span></span></span></span></span></span></td>
-			<td class="xl71" colspan="1" rowspan="9" style="border-bottom:1px solid black; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">21天</span></span></span></span></span></span></td>
-			<td class="xl72" colspan="1" rowspan="9" style="border-bottom:1px solid black; width:87px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid black; border-left:1px solid gray"><span style="font-size:19px"><span style="color:#666666"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">不提供</span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://134.208.29.176:8080/toread/opac"><span style="color:#000000;"><span style="font-size:14.0pt">東華大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://lib.ctcn.edu.tw/" title="耕莘健康管理專科學校"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">耕莘健康管理專科學校</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://webopac.hfu.edu.tw/webopac/"><span style="color:#000000;"><span style="font-size:14.0pt">華梵大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><u><a href="https://holding.lib.ntut.edu.tw/" title="臺北科技大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">臺北科技大學</span></span></span></span></span></span></span></a></u></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://www.lib.ntu.edu.tw/"><span style="color:#000000;"><span style="font-size:14.0pt">臺灣大學</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid gray; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><a href="http://libsearch.tcpa.edu.tw/webpacIndex.jsp"><span style="color:#000000;"><span style="font-size:14.0pt">臺灣戲曲學院</span></span></a></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl84" style="border-bottom:1px solid black; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><a href="https://lib.ntua.edu.tw/wSite/mp" title="臺灣藝術大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="font-size:14.0pt">臺灣藝術大學</span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl84" style="border-bottom:1px solid black; height:27px; width:214px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; background-color:white; border-top:none; border-right:1px solid gray; border-left:none"><span style="font-size:1em;"><u><a href="https://lib.tfai.org.tw/" title="前往國家電影及視聽文化中心網站">國家電影及視聽文化中心</a></u></span></td>
-		</tr>
-	</tbody>
-</table>
-
-<p><span style="background-color:#ffff00;">【南部地區】</span></p>
-
-<table style="border-collapse:collapse; width:707px" width="708">
-	<colgroup>
-		<col style="width:112pt" width="149" />
-		<col style="width:175pt" width="234" />
-		<col style="width:87pt" width="116" />
-		<col style="width:82pt" width="110" />
-		<col style="width:74pt" width="99" />
-	</colgroup>
-	<tbody>
-		<tr>
-			<td class="xl66" style="border-width: 1px; border-style: solid; border-color: black; height: 47px; width: 149px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153);"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none"></span></span></span></span></span></span>
-			<div style="-webkit-text-stroke-width:0px"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="-webkit-tap-highlight-color:rgba(0, 0, 0, 0)"><span style="outline:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="-webkit-tap-highlight-color:rgba(0, 0, 0, 0)"><span style="box-sizing:border-box"><span style="outline:none"><span style="box-sizing:border-box"><span style="font-variant-ligatures:normal"><span style="box-sizing:border-box"><span style="font-variant-caps:normal"><span style="box-sizing:border-box"><span style="orphans:2"><span style="box-sizing:border-box"><span style="widows:2"><span style="box-sizing:border-box"><span style="text-decoration-thickness:initial"><span style="box-sizing:border-box"><span style="text-decoration-style:initial"><span style="box-sizing:border-box"><span style="text-decoration-color:initial"><span style="box-sizing:border-box"><span style="box-sizing:border-box">組織名稱</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></div>
-			</td>
-			<td class="xl67" style="border-bottom: 1px solid black; width: 234px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">合作學校</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl67" style="border-bottom: 1px solid black; width: 116px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">借書冊數</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl67" style="border-bottom: 1px solid black; width: 110px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">借書期限</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl67" style="border-bottom: 1px solid black; width: 99px; text-align: center; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; background-color: rgb(0, 0, 153); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span style="font-size:19px"><span style="color:white"><span style="font-weight:700"><span style="font-family:微軟正黑體,sans-serif"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">預約續借</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl69" rowspan="10" style="border-bottom:none; height:517px; width:149px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="http://kaul.lib.stu.edu.tw/" target="_blank"><span style="color:#0000ff;"><span style="font-size:14.0pt">高雄地區大學圖書館聯盟</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl70" style="border-bottom:1px solid black; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="http://lib.wzu.edu.tw/" target="_blank"><span style="color:#000000;"><span style="font-size:14.0pt">文藻外語大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="10" style="border-bottom:none; width:116px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">5冊</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="10" style="border-bottom:none; width:110px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">14天</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="10" style="border-bottom:none; width:99px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">不提供</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="http://webpac2.csu.edu.tw/webpacIndex.jsp" target="_blank"><span style="color:#000000;"><span style="font-size:14.0pt">正修科技大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://lib.cafa.edu.tw/" title="空軍軍官學校"><span style="color:#000000;"><span style="font-size:14.0pt">空軍軍官學校</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://afats.nknu.edu.tw/officialweb/frontend" title="空軍航空技術學院"><span style="color:#000000;"><span style="font-size:14.0pt">空軍航空技術學院</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><a href="http://210.60.92.160/F?func=file&amp;file_name=find-b&amp;CON_LNG=CHI" title="台鋼科技大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="font-size:14.0pt">台鋼科技大學</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></a></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://www.lib.nkust.edu.tw/portal/" title="高雄科技大學"><span style="color:#000000;"><span style="font-size:14.0pt">高雄科技大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://library.rocma.edu.tw/" title="陸軍軍官學校"><span style="color:#000000;"><span style="font-size:14.0pt">陸軍軍官學校</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://webpac.isu.edu.tw/webpac/" title="義守大學"><span style="color:#000000;"><span style="font-size:14.0pt">義守大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://webpact.fy.edu.tw/" title="輔英科技大學"><span style="color:#000000;"><span style="font-size:14.0pt">輔英科技大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl73" style="border-bottom:none; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://webpac.stu.edu.tw/webopac/" title="樹德科技大學"><span style="color:#000000;"><span style="font-size:14.0pt">樹德科技大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl71" rowspan="5" style="border-bottom:1px solid black; height:235px; width:149px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:1px solid black; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">個別合作</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl74" style="border-bottom:1px solid black; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:1px solid black; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://lis.nsysu.edu.tw/" title="中山大學"><span style="color:#000000;"><span style="font-size:14.0pt">中山大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl75" style="border-bottom:1px solid black; width:116px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:1px solid black; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">2冊</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="2" style="border-bottom:1px solid black; width:110px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:1px solid black; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">14天</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="5" style="border-bottom:1px solid black; width:99px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:1px solid black; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">不提供</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl65" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><a href="https://webpac-lis.stust.edu.tw/F?RN=368326329" title="南臺科技大學"><span style="color:#000000;"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">南台科技大學</span></span></span></span></span></span></span></span></span></span></span></span></span></span></a></td>
-			<td class="xl76" style="border-bottom:1px solid black; width:116px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">5冊</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl65" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://www.lib.ncku.edu.tw/?to=web" title="成功大學"><span style="color:#000000;">成功大學</span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="2" style="border-bottom:1px solid black; width:116px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">5冊</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl71" rowspan="2" style="border-bottom:1px solid black; width:110px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:1px solid black"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">21天</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://lib.tnnua.edu.tw/" title="南台科技大學"><span style="color:#000000;"><span style="font-size:14.0pt">臺南藝術大學</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-		<tr>
-			<td class="xl70" style="border-bottom:1px solid black; height:47px; width:234px; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="text-decoration:underline"><span style="font-weight:400"><span style="font-style:normal"><span style="font-family:新細明體,serif"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><a href="https://www.ksml.edu.tw/home.aspx" title="南台科技大學"><span style="color:#000000;"><span style="font-size:14.0pt">高雄市立圖書館</span></span></a></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl76" style="border-bottom:1px solid black; width:116px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">30冊</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-			<td class="xl76" style="border-bottom:1px solid black; width:110px; text-align:center; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:middle; border-top:none; border-right:1px solid black; border-left:none"><span style="font-size:19px"><span style="color:gray"><span style="font-family:微軟正黑體,sans-serif"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box"><span style="box-sizing:border-box">28天</span></span></span></span></span></span></span></span></span></span></span></span></span></span></td>
-		</tr>
-	</tbody>
-</table>
+<section aria-labelledby="usc-ill-south-group-1" class="ill-group" data-group=""><h4 id="usc-ill-south-group-1">高雄地區大學圖書館聯盟</h4><dl class="ill-group-rules"><div><dt>借閱冊數</dt><dd>5 冊</dd></div><div><dt>借閱期限</dt><dd>14 天</dd></div><div><dt>預約／續借</dt><dd>不提供</dd></div></dl><h5>合作圖書館</h5><ul class="ill-school-list"><li data-record=""><a data-school="" href="http://lib.wzu.edu.tw/">文藻外語大學</a></li><li data-record=""><a data-school="" href="http://webpac2.csu.edu.tw/webpacIndex.jsp">正修科技大學</a></li><li data-record=""><a data-school="" href="https://lib.cafa.edu.tw/">空軍軍官學校</a></li><li data-record=""><a data-school="" href="https://afats.nknu.edu.tw/officialweb/frontend">空軍航空技術學院</a></li><li data-record=""><a data-school="" href="http://210.60.92.160/F?func=file&amp;file_name=find-b&amp;CON_LNG=CHI">台鋼科技大學</a></li><li data-record=""><a data-school="" href="https://www.lib.nkust.edu.tw/portal/">高雄科技大學</a></li><li data-record=""><a data-school="" href="https://library.rocma.edu.tw/">陸軍軍官學校</a></li><li data-record=""><a data-school="" href="https://webpac.isu.edu.tw/webpac/">義守大學</a></li><li data-record=""><a data-school="" href="https://webpact.fy.edu.tw/">輔英科技大學</a></li><li data-record=""><a data-school="" href="https://webpac.stu.edu.tw/webopac/">樹德科技大學</a></li></ul></section><section aria-labelledby="usc-ill-south-group-2" class="ill-group" data-group=""><h4 id="usc-ill-south-group-2">個別合作</h4><div aria-label="個別合作借閱規則比較（可左右捲動）" class="ill-table-scroll" role="region" tabindex="0"><table class="ill-compare"><caption>個別合作館借閱規則</caption><thead><tr><th scope="col">合作圖書館</th><th scope="col">借閱冊數</th><th scope="col">借閱期限</th><th scope="col">預約／續借</th></tr></thead><tbody><tr data-record=""><th scope="row"><a data-school="" href="https://lis.nsysu.edu.tw/">中山大學</a></th><td>2 冊</td><td>14 天</td><td>不提供</td></tr><tr data-record=""><th scope="row"><a data-school="" href="https://webpac-lis.stust.edu.tw/F?RN=368326329">南台科技大學</a></th><td>5 冊</td><td>14 天</td><td>不提供</td></tr><tr data-record=""><th scope="row"><a data-school="" href="https://www.lib.ncku.edu.tw/?to=web">成功大學</a></th><td>5 冊</td><td>21 天</td><td>不提供</td></tr><tr data-record=""><th scope="row"><a data-school="" href="https://lib.tnnua.edu.tw/">臺南藝術大學</a></th><td>5 冊</td><td>21 天</td><td>不提供</td></tr><tr data-record=""><th scope="row"><a data-school="" href="https://www.ksml.edu.tw/home.aspx">高雄市立圖書館</a></th><td>30 冊</td><td>28 天</td><td>不提供</td></tr></tbody></table></div></section></section>
+</div>
+<p class="ill-note" hidden="" id="usc-ill-empty"><strong>查無符合條件的合作圖書館。</strong> 請調整校名、館名或地區，或選擇「清除篩選」。</p>
+</section>
+<section aria-labelledby="usc-ill-notice-title" class="ill-panel" id="usc-ill-notice">
+<h2 id="usc-ill-notice-title">注意事項與相關規章</h2>
+<ul class="ill-list">
+<li>請於借證期限內歸還館際借書證。</li>
+<li>還證前，須確認他館全部圖書已歸還，並繳清全部逾期罰款。</li>
+<li>合作館的圖書借閱權限與本館館際借書證借用期限不同，請分別確認。</li>
+</ul>
+<ul class="ill-links">
+<li>詳細辦法：<a href="https://lib.usc.edu.tw/var/file/75/1075/img/391/788308959.pdf">實踐大學圖書館館際合作規則 第四條 館際借書證服務辦法</a>（PDF）</li>
+</ul>
+</section>
+<div class="ill-bottom"><a href="#usc-ill-top">返回本頁頂端</a></div>
+</main>
+<script>
+(function () {
+  'use strict';
+  var root = document.getElementById('usc-ill-top');
+  if (!root) return;
+  var tools = root.querySelector('#usc-ill-tools');
+  var search = root.querySelector('#usc-ill-search');
+  var regionFilter = root.querySelector('#usc-ill-region-filter');
+  var clear = root.querySelector('#usc-ill-clear');
+  var status = root.querySelector('#usc-ill-status');
+  var empty = root.querySelector('#usc-ill-empty');
+  var regions = Array.prototype.slice.call(root.querySelectorAll('[data-region]'));
+  if (!tools || !search || !regionFilter || !clear || !status || !empty || !regions.length) return;
+  var total = root.querySelectorAll('[data-record]').length;
+  function normalize(value) {
+    return value.toLowerCase().replace(/臺/g, '台').replace(/[\s（）()]/g, '');
+  }
+  function update() {
+    var term = normalize(search.value);
+    var selected = regionFilter.value;
+    var count = 0;
+    regions.forEach(function (section) {
+      var active = selected === 'all' || section.id === selected;
+      var regionCount = 0;
+      section.querySelectorAll('[data-record]').forEach(function (row) {
+        var school = row.querySelector('[data-school]');
+        var match = active && (!term || normalize(school.textContent).indexOf(term) !== -1);
+        row.hidden = !match;
+        if (match) regionCount += 1;
+      });
+      section.querySelectorAll('[data-group]').forEach(function (group) {
+        group.hidden = !group.querySelector('[data-record]:not([hidden])');
+      });
+      section.hidden = regionCount === 0;
+      count += regionCount;
+    });
+    empty.hidden = count !== 0;
+    status.textContent = '顯示 ' + count + ' 筆合作關係資料（共 ' + total + ' 筆）';
+  }
+  search.addEventListener('input', function (event) {
+    if (!event.isComposing) update();
+  });
+  search.addEventListener('compositionend', update);
+  regionFilter.addEventListener('change', update);
+  clear.addEventListener('click', function () {
+    search.value = '';
+    regionFilter.value = 'all';
+    update();
+    search.focus();
+  });
+  update();
+  tools.hidden = false;
+}());
+</script>
+</body>
+</html>
